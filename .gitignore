@@ -1,0 +1,6 @@
+/cppmorse
+cppmorse
+*.o
+*.exe
+*.dSYM/
+.DS_Store
